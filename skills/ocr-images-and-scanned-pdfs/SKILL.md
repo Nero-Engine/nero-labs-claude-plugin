@@ -1,6 +1,6 @@
 ---
 name: ocr-images-and-scanned-pdfs
-description: Read the text out of images and scanned PDFs in bulk with OCR. Use when the user has a list, sheet or dataset of image or scanned PDF links (receipts, invoices, letters, photos of documents, screenshots, product labels) and wants the text from each, in English or other languages, kept next to their own columns.
+description: "Read the text out of images and scanned PDFs in bulk with OCR. Use when the user has a list, sheet or dataset of image or scanned PDF links (receipts, invoices, letters, photos of documents, screenshots, product labels) and wants the text from each, in English or other languages, kept next to their own columns."
 ---
 
 # Bulk OCR: Image & Scanned PDF to Text
@@ -37,7 +37,7 @@ For PDFs that already contain text (not scans), use the extract-text-from-pdfs s
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.005 per page read by OCR (an image is one page). Blank pages are free. 1,000 pages = about $5.
 - $0.001 per PDF page copied from its own text layer.

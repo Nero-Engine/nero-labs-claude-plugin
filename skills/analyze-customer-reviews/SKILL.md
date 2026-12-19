@@ -1,6 +1,6 @@
 ---
 name: analyze-customer-reviews
-description: Analyse customer reviews in bulk: sentiment, complaint and praise categories and themes, a verbatim key quote, urgent flags, one written report per business (top complaints and praise with real counts, what is getting better or worse, suggested fixes) and optional ready-to-post owner reply drafts that never promise refunds or admit fault. Use when the user has Google Maps, Trustpilot, Yelp, Amazon, TripAdvisor or app store reviews in a dataset, CSV or Google Sheet and wants to know what customers complain about, compare locations, report to a client, or reply to unanswered reviews.
+description: "Analyse customer reviews in bulk: sentiment, complaint and praise categories and themes, a verbatim key quote, urgent flags, one written report per business (top complaints and praise with real counts, what is getting better or worse, suggested fixes) and optional ready-to-post owner reply drafts that never promise refunds or admit fault. Use when the user has Google Maps, Trustpilot, Yelp, Amazon, TripAdvisor or app store reviews in a dataset, CSV or Google Sheet and wants to know what customers complain about, compare locations, report to a client, or reply to unanswered reviews."
 ---
 
 # Review Analyzer: Sentiment, Complaints, Themes & Reply Drafts
@@ -34,7 +34,7 @@ Runs the Nero Labs Apify Actor `nerolabs/review-analyzer` (https://apify.com/ner
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per review analysed. 1,000 reviews = about $2. Star-only reviews and failed AI calls are never charged.
 - $0.03 per written business report, $0.005 per reply draft (only if switched on).

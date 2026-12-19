@@ -1,11 +1,15 @@
 ---
 name: monitor-uk-companies-house
-description: Look up UK companies on Companies House or watch them for changes: new filings, director appointments and resignations, changes to people with significant control (PSC), and status changes such as strike-off or liquidation. Use when the user wants alerts when a client, competitor or supplier files something, or a quick status lookup by company number.
+description: "Look up UK companies on Companies House or watch them for changes: new filings, director appointments and resignations, changes to people with significant control (PSC), and status changes such as strike-off or liquidation. Use when the user wants alerts when a client, competitor or supplier files something, or a quick status lookup by company number."
 ---
 
 # UK Companies House Monitor: Filings, Directors & PSC Alerts
 
 Runs the Nero Labs Apify Actor `nerolabs/uk-companies-house-monitor` (https://apify.com/nerolabs/uk-companies-house-monitor) through the connector tool `nerolabs--uk-companies-house-monitor`.
+
+## Data source and opt-out
+
+Data comes only from the official Companies House public register (company details, officers and people with significant control as published). These are public register records, so Nero Labs cannot change or remove them. A person or business that wants an entry corrected, protected or removed has to ask Companies House directly. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -27,7 +31,7 @@ Runs the Nero Labs Apify Actor `nerolabs/uk-companies-house-monitor` (https://ap
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.01 per company looked up.
 - Monitor mode: $0.05 per company with a change, $0.002 per company confirmed unchanged. Watching 50 companies daily with no changes = about $3 a month.

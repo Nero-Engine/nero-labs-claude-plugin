@@ -1,6 +1,6 @@
 ---
 name: check-website-speed
-description: Run Google PageSpeed Insights (Lighthouse) on many websites at once and get performance, SEO, accessibility and best-practice scores, Core Web Vitals and the top speed fixes for each. Use when the user asks how fast a list of sites is, which leads have slow websites, to audit Core Web Vitals across a sheet or dataset, or to track site speed on a schedule.
+description: "Run Google PageSpeed Insights (Lighthouse) on many websites at once and get performance, SEO, accessibility and best-practice scores, Core Web Vitals and the top speed fixes for each. Use when the user asks how fast a list of sites is, which leads have slow websites, to audit Core Web Vitals across a sheet or dataset, or to track site speed on a schedule."
 ---
 
 # Bulk PageSpeed & Lighthouse Checker
@@ -35,7 +35,7 @@ No Google API key needed; the Actor includes one.
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.005 per completed report (one page on one device). 200 sites on mobile = about $1. Pages Google could not load are free.
 - $0.01 per exported file, $0.02 per webhook delivery.

@@ -1,11 +1,21 @@
 ---
 name: uk-company-risk-report
-description: Produce a full plain-English risk report on a UK limited company: status, overdue accounts, strike-off warnings, director track record and disqualifications, people with significant control, charges, insolvency history and Gazette notices, as red, amber and green flags with a verdict. Use for credit checks, supplier due diligence, KYB onboarding, or before signing a contract with a UK company.
+description: "Produce a full plain-English risk report on a UK limited company: status, overdue accounts, strike-off warnings, director track record and disqualifications, people with significant control, charges, insolvency history and Gazette notices, as red, amber and green flags with a verdict. Use for credit checks, supplier due diligence, KYB onboarding, or before signing a contract with a UK company."
 ---
 
 # UK Company Risk Report (Companies House and Gazette)
 
 Runs the Nero Labs Apify Actor `nerolabs/uk-company-risk-report` (https://apify.com/nerolabs/uk-company-risk-report) through the connector tool `nerolabs--uk-company-risk-report`.
+
+## Notice (include it in your answer)
+
+**This is general information from official public sources (Companies House and The Gazette). It is not legal, financial or tax advice, and a red or amber flag is not a finding of wrongdoing. Check the official source or a qualified adviser before acting on it.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
+
+## Data source and opt-out
+
+Data comes only from the official public registers Companies House and The Gazette (it names directors and people with significant control as the registers publish them). These are public register records, so Nero Labs cannot change or remove them. A person or business that wants an entry corrected, protected or removed has to ask Companies House or The Gazette directly. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -29,7 +39,7 @@ For a quick yes or no on many businesses, the verify-uk-business skill is cheape
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.50 per full report. A name that needs choosing between candidates costs $0.01.
 

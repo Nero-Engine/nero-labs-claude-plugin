@@ -1,6 +1,6 @@
 ---
 name: transcribe-audio-and-video
-description: Transcribe many audio or video files to text at once, in about 60 languages, with optional speaker labels, timestamps and SRT subtitles. Use when the user has a list, sheet or dataset of recording links (calls, voicemails, podcasts, interviews, meetings, YouTube-style video files, Google Drive or Dropbox links) and wants a transcript for each kept next to their own columns.
+description: "Transcribe many audio or video files to text at once, in about 60 languages, with optional speaker labels, timestamps and SRT subtitles. Use when the user has a list, sheet or dataset of recording links (calls, voicemails, podcasts, interviews, meetings, YouTube-style video files, Google Drive or Dropbox links) and wants a transcript for each kept next to their own columns."
 ---
 
 # Bulk Transcription: Audio & Video to Text
@@ -36,7 +36,7 @@ To grade sales or receptionist calls, use the score-call-recordings skill instea
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.01 per started minute of audio in text mode, $0.02 per minute with speakers and timestamps. 10 hours of audio in text mode = about $6. Silent files and failed links are free.
 - $0.01 per exported file, $0.02 per webhook delivery.

@@ -42,11 +42,9 @@ Bulk jobs on spreadsheets, Google Sheets and Apify datasets, done from a convers
 | Alerts on new SEC filings (8-K, Form 4, 13D) | `monitor-sec-filings` | [SEC Filings Monitor: EDGAR 8-K, Form 4 Insider & 13D Alerts](https://apify.com/nerolabs/sec-edgar-filing-monitor) | $0.1 per result |
 | Look up or watch Irish companies | `ireland-company-lookup` | [Ireland CRO Company Registry Lookup & Monitor: Filing Alerts](https://apify.com/nerolabs/ireland-cro-monitor) | $0.01 per company lookup |
 | Look up or watch Polish companies (KRS) | `poland-company-lookup` | [Poland KRS Company Registry Lookup & Monitor (KYB)](https://apify.com/nerolabs/poland-krs-monitor) | $0.01 per company record returned |
-| UK self-storage prices and offers | `uk-self-storage-prices` | [UK Self-Storage Price & Offer Monitor](https://apify.com/nerolabs/uk-storage-price-monitor) | $0.1 per store checked (one-time lookup) |
 | Find the nearest UK tip for a postcode | `find-uk-tip-recycling-centre` | [UK Waste & Tip Finder](https://apify.com/nerolabs/uk-waste-tip-finder) | $0.02 per site found |
 | FFXIV market board prices and deal alerts | `ffxiv-market-prices` | [FFXIV Market Board Price Checker + Deal Monitor](https://apify.com/nerolabs/ffxiv-market-monitor) | $0.01 per item price checked |
 | Irish passport application status | `ireland-passport-status` | [Ireland Passport Application Status Tracker](https://apify.com/nerolabs/ireland-passport-tracker) | $0.01 per application lookup |
-| USCIS processing times and inquiry dates | `uscis-processing-times` | [USCIS Processing Time Monitor](https://apify.com/nerolabs/uscis-processing-time-monitor) | $0.02 per processing-time lookup |
 | Australia visa processing times | `australia-visa-processing-times` | [Australia Visa Processing Time Monitor](https://apify.com/nerolabs/au-visa-processing-monitor) | $0.01 per visa processing-time lookup |
 | New Zealand visa processing times | `new-zealand-visa-processing-times` | [New Zealand Visa Processing Time Monitor](https://apify.com/nerolabs/nz-visa-processing-monitor) | $0.01 per visa processing-time lookup |
 
@@ -68,11 +66,26 @@ Before a run likely to cost more than about $1, Claude tells you the estimate an
 
 Runs are billed per result to **your own Apify account** at the Actor's pay-per-event price shown above. There is no subscription and no charge from this plugin itself. Failed links, blocked sites and skipped items are not charged. Paid Apify plans get tier discounts.
 
+## Not professional advice
+
+The visa, immigration, passport, pay, tax, breach-deadline and company-risk skills give general information from official public sources. It is not legal, immigration or tax advice. Check the official source or a qualified adviser before acting on it. Claude is instructed to say so in every answer from these skills:
+
+- Visa and immigration: `australia-visa-processing-times`, `new-zealand-visa-processing-times`, `ireland-passport-status`, and the visa sponsorship field of `enrich-job-posts` (it only records what a job post says).
+- Law and deadlines: `breach-notification-deadlines`, `check-pay-transparency-rules`.
+- Pay and tax: `us-minimum-wage`, `check-sales-tax-nexus`.
+- Company risk and trust: `uk-company-risk-report` and `verify-uk-business` (an automated read of public records, not a finding of wrongdoing).
+
+## Where contact and people data comes from, and how to opt out
+
+- **`find-website-contact-details`** reads only a business's own public website pages (the home page and contact-like pages on the same site). It returns role inboxes such as info@ and sales@ by default, never guesses an address, and honours robots.txt. Opt out, two ways: add `User-agent: nerolabs-website-contact-finder` and `Disallow: /` to the site's robots.txt, or email founder@neroengine.com from an address at the domain to be put on the tool's do-not-read list, which the tool obeys on every run (the row comes back as `opted_out` and is not charged). Privacy concerns also go to founder@neroengine.com.
+- **Registry tools** (`uk-company-risk-report`, `verify-uk-business`, `monitor-uk-companies-house`, `ireland-company-lookup`, `poland-company-lookup`, `monitor-sec-filings`) read only the named official public registers (Companies House, The Gazette, the UK Sanctions List, the Food Standards Agency, the Irish CRO, the Polish KRS, SEC EDGAR). They can show officer, board or insider names as the register publishes them. Nero Labs cannot change a register entry: ask the register itself to correct, protect or remove it. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
+- **`validate-email-list`** and **`validate-phone-numbers`** only check the addresses and numbers the user supplies. They look up nobody's details. A person who wants their address or number removed should ask the owner of the list.
+
 ## Data
 
 The plugin itself stores nothing and contains no code: it is instructions (skills) plus one connector.
 
-- **Connector:** Apify's hosted MCP server at `mcp.apify.com`, limited to the 39 Nero Labs Actors listed above. You sign in to it with Apify OAuth. Claude sends the inputs you give (dataset IDs, file and sheet links, lists of URLs, inline rows) to Apify, which runs the Actor in your Apify account and stores the results in your account's datasets and key-value stores, under your Apify data retention settings.
+- **Connector:** Apify's hosted MCP server at `mcp.apify.com`, limited to the 41 Nero Labs Actors listed above. You sign in to it with Apify OAuth. Claude sends the inputs you give (dataset IDs, file and sheet links, lists of URLs, inline rows) to Apify, which runs the Actor in your Apify account and stores the results in your account's datasets and key-value stores, under your Apify data retention settings.
 - **Links you supply:** the Actors download the files, sheets, websites and media you point them at.
 - **Outside services used by some Actors:**
   - Bulk Transcription and Call Score send the audio of your recordings to OpenAI's speech and language API (`api.openai.com`) to transcribe and review them.
@@ -81,11 +94,15 @@ The plugin itself stores nothing and contains no code: it is instructions (skill
   - Dataset to Postgres, Supabase & MySQL writes your rows into the database you choose, with the connection string you give it.
   - Dataset AI Enrichment and the Chart Generator's optional summary send row text to AI models through Apify's OpenRouter Actor (openrouter.ai).
   - Website Contact Finder, Tech Stack Detector and UK Business Trust Check read the public websites you list; Trust Check and the company tools query official registers (Companies House, The Gazette, UK Sanctions List, Food Standards Agency, Ireland CRO, Poland KRS, SEC EDGAR).
-  - The monitors read their public sources (Big Yellow, Shurgard, Universalis, OpenStreetMap, Irish DFA passport tracker, USCIS, Australian Home Affairs, Immigration New Zealand), some through Apify's proxy.
+  - The monitors read their public sources (Universalis, OpenStreetMap, Irish DFA passport tracker, Australian Home Affairs, Immigration New Zealand). Where a site blocks a request, the page is skipped and reported as blocked, and no tool in this plugin tries to get round a block.
   - The data tools (filter, clean, join, pivot, diff, OCR, PDF, screenshots, downloads, email and phone validation, WHOIS) work inside the Apify run, apart from reading the links, domains and DNS records you give them.
 - Nero Labs, the publisher, receives the usual Apify developer statistics (run counts and charges), not your data.
 
 Full privacy policy: [PRIVACY.md](PRIVACY.md).
+
+## Changelog
+
+- **1.10.0 (19 December 2026):** (1) Removed the residential proxy option and any other way round a site's blocking from the article extractor, contact finder and tech stack skills; a blocked page is now skipped and reported as blocked. (2) Added a "not legal, immigration or tax advice" notice, which Claude must include in its answer, to the visa, immigration, passport, pay, tax, breach-deadline and company-risk skills. (3) Added data source and opt-out statements for every skill that returns business contact details or named officers; the contact finder now has a do-not-read list a business can join. (4) Removed `uk-self-storage-prices` and `uscis-processing-times`, because their Actors always fetch through a residential proxy.
 
 ## Support
 

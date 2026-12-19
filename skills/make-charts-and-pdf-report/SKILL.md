@@ -1,6 +1,6 @@
 ---
 name: make-charts-and-pdf-report
-description: Turn a spreadsheet, CSV, JSON or Apify dataset into chart images (bar, line, area, pie, donut, scatter as PNG and SVG) and an optional PDF or HTML report with KPIs and a short plain-English summary. Use when the user wants charts as files to share, a client-ready PDF report, or a chart of data too large to paste into the chat.
+description: "Turn a spreadsheet, CSV, JSON or Apify dataset into chart images (bar, line, area, pie, donut, scatter as PNG and SVG) and an optional PDF or HTML report with KPIs and a short plain-English summary. Use when the user wants charts as files to share, a client-ready PDF report, or a chart of data too large to paste into the chat."
 ---
 
 # Chart Generator & PDF Report from Any Dataset
@@ -33,7 +33,7 @@ Runs the Nero Labs Apify Actor `nerolabs/dataset-charts-report` (https://apify.c
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.03 per chart drawn. $0.40 per report built. A report with 3 charts = $0.49.
 - $0.02 per webhook delivery.

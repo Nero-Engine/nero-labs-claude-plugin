@@ -1,6 +1,6 @@
 ---
 name: extract-article-text
-description: Get the full text of many news or blog articles at once, with headline, author, publish date, publisher, image, tags and word count. Use when the user has a list, sheet or scraper dataset of article links (Google News, RSS, search results, a sitemap) and wants the stories themselves, wants articles as clean Markdown for an LLM or RAG pipeline, wants to monitor news daily and read only new stories, or wants a coverage list of who wrote what and when.
+description: "Get the full text of many news or blog articles at once, with headline, author, publish date, publisher, image, tags and word count. Use when the user has a list, sheet or scraper dataset of article links (Google News, RSS, search results, a sitemap) and wants the stories themselves, wants articles as clean Markdown for an LLM or RAG pipeline, wants to monitor news daily and read only new stories, or wants a coverage list of who wrote what and when."
 ---
 
 # Bulk Article Extractor: Full Text from a CSV, Sheet or Dataset
@@ -21,7 +21,7 @@ Runs the Nero Labs Apify Actor `nerolabs/bulk-article-extractor` (https://apify.
 - `textFormat`: `plain` (default), `markdown` (adds a markdown column, best for LLMs), `html` or `none` (metadata only).
 - `onlyNewUrls: true` with a `stateName` per feed skips links already extracted in earlier runs, free; made for daily monitoring.
 - `minWords` (default 50): shorter pages (videos, galleries, paywall stubs) are marked `too_short` and free.
-- `respectRobotsTxt` stays on. `proxyConfiguration` is off by default and rarely helps: big publishers that block (NYT, Forbes) block by browser check, not address.
+- `respectRobotsTxt` stays on. If a site blocks the request, that page is skipped and reported as blocked (`extractStatus`); never try to get round the block, and never use any input that retries or evades a site's blocking, even if the Actor's input schema lists one.
 - `keep`: `all`, `extracted` or `problems`. `exportFormats` for CSV or Excel.
 
 ## How to run it
@@ -36,11 +36,11 @@ Runs the Nero Labs Apify Actor `nerolabs/bulk-article-extractor` (https://apify.
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per article returned. 1,000 articles = about $2.
 - Blocked, failed, duplicate and paywall-preview links are free.
-- $0.01 per exported file (only when the run returned an article), $0.005 per webhook delivery. Residential proxy, if turned on, adds $0.01 per article.
+- $0.01 per exported file (only when the run returned an article), $0.005 per webhook delivery.
 
 Before a run likely to cost more than about $1, tell the user the estimate in one line and set a cap (`maxItems`) so the bill cannot run away.
 

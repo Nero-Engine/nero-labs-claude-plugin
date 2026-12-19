@@ -1,11 +1,17 @@
 ---
 name: australia-visa-processing-times
-description: Get Australia's official visa processing times from Home Affairs per subclass and stream (25th, 50th, 75th and 90th percentiles), estimate where an application with a given lodgement date stands, or watch subclasses for changes. Use for migration agents and applicants asking how long an Australian visa (189, 190, 186, 482, 820 and others) takes.
+description: "Get Australia's official visa processing times from Home Affairs per subclass and stream (25th, 50th, 75th and 90th percentiles), estimate where an application with a given lodgement date stands, or watch subclasses for changes. Use for migration agents and applicants asking how long an Australian visa (189, 190, 186, 482, 820 and others) takes."
 ---
 
 # Australia Visa Processing Time Monitor
 
 Runs the Nero Labs Apify Actor `nerolabs/au-visa-processing-monitor` (https://apify.com/nerolabs/au-visa-processing-monitor) through the connector tool `nerolabs--au-visa-processing-monitor`.
+
+## Notice (include it in your answer)
+
+**This is general information from official public sources. It is not legal, immigration or tax advice. Check the official source or a qualified adviser before acting on it.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
 
 ## Use it for requests like
 
@@ -29,7 +35,7 @@ Runs the Nero Labs Apify Actor `nerolabs/au-visa-processing-monitor` (https://ap
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.01 per lookup, $0.015 per client estimate.
 - Monitor mode: $0.05 per change, $0.002 per subclass unchanged.

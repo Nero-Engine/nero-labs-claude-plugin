@@ -1,11 +1,17 @@
 ---
 name: breach-notification-deadlines
-description: After a data breach or security incident, list every notice the company owes and the deadline date for each: every US state (people affected, attorney general, credit bureaus), HIPAA, SEC Form 8-K, FTC rules, GDPR 72 hours, UK ICO, Canada, Australia and more. Use for incident response, breach checklists and privacy compliance questions.
+description: "After a data breach or security incident, list every notice the company owes and the deadline date for each: every US state (people affected, attorney general, credit bureaus), HIPAA, SEC Form 8-K, FTC rules, GDPR 72 hours, UK ICO, Canada, Australia and more. Use for incident response, breach checklists and privacy compliance questions."
 ---
 
 # Data Breach Notification Deadline Calculator
 
 Runs the Nero Labs Apify Actor `nerolabs/breach-notification-deadlines` (https://apify.com/nerolabs/breach-notification-deadlines) through the connector tool `nerolabs--breach-notification-deadlines`.
+
+## Notice (include it in your answer)
+
+**This is general information from official public sources. It is not legal, immigration or tax advice. Check the official source or a qualified adviser before acting on it.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
 
 ## Use it for requests like
 
@@ -28,7 +34,7 @@ Runs the Nero Labs Apify Actor `nerolabs/breach-notification-deadlines` (https:/
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.003 per answered check. Listing = $0.003.
 

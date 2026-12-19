@@ -1,6 +1,6 @@
 ---
 name: score-call-recordings
-description: Review and score phone call recordings with AI: outcome, booked or not, lead quality, questions the caller asked that were missed, a 0 to 10 score, the next step and a speaker transcript. Use when the user asks to QA receptionist, sales, support or AI voice agent calls, audit missed bookings, score a call log from GoHighLevel, Vapi, Retell, Twilio, CallRail or Aircall, or answer custom questions about every call.
+description: "Review and score phone call recordings with AI: outcome, booked or not, lead quality, questions the caller asked that were missed, a 0 to 10 score, the next step and a speaker transcript. Use when the user asks to QA receptionist, sales, support or AI voice agent calls, audit missed bookings, score a call log from GoHighLevel, Vapi, Retell, Twilio, CallRail or Aircall, or answer custom questions about every call."
 ---
 
 # Call Score: AI Call Review & QA
@@ -35,7 +35,7 @@ For plain transcripts without scoring, use the transcribe-audio-and-video skill 
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.04 per started minute of call. 100 calls of 3 minutes = about $12. Silent calls and failed links are free.
 - $0.01 per exported file, $0.02 per webhook delivery.

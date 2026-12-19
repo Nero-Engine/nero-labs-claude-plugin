@@ -1,11 +1,17 @@
 ---
 name: us-minimum-wage
-description: Find the legal hourly minimum wage and tipped cash wage at any US address, city, county or state on any date, including city rates, industry rates and the next scheduled change, with the government source. Use when the user asks "what is the minimum wage in X", is setting pay or checking payroll, or has a list of work locations to check.
+description: "Find the legal hourly minimum wage and tipped cash wage at any US address, city, county or state on any date, including city rates, industry rates and the next scheduled change, with the government source. Use when the user asks \"what is the minimum wage in X\", is setting pay or checking payroll, or has a list of work locations to check."
 ---
 
 # US Minimum Wage by Address and Date
 
 Runs the Nero Labs Apify Actor `nerolabs/us-minimum-wage` (https://apify.com/nerolabs/us-minimum-wage) through the connector tool `nerolabs--us-minimum-wage`.
+
+## Notice (include it in your answer)
+
+**This is general information from official public sources. It is not legal, employment or tax advice. Check the official source or a qualified adviser before acting on it.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
 
 ## Use it for requests like
 
@@ -28,7 +34,7 @@ Runs the Nero Labs Apify Actor `nerolabs/us-minimum-wage` (https://apify.com/ner
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.003 per answered lookup. 1,000 addresses = $3. Failed lookups are free.
 

@@ -1,11 +1,17 @@
 ---
 name: enrich-job-posts
-description: Add clean AI fields to scraped job posts: yearly salary min and max in one currency (never invented, checked against the job text), seniority, remote, hybrid or onsite, visa sponsorship, contract type, job category, required skills, years of experience and a one-line summary. Use when the user has LinkedIn Jobs, Indeed, Glassdoor or career-site (Greenhouse, Lever, Ashby, Workday) results in a dataset, CSV or Google Sheet and wants to filter by pay, level, remote or visa, normalise salaries, build a job board, or research hiring and skills.
+description: "Add clean AI fields to scraped job posts: yearly salary min and max in one currency (never invented, checked against the job text), seniority, remote, hybrid or onsite, visa sponsorship, contract type, job category, required skills, years of experience and a one-line summary. Use when the user has LinkedIn Jobs, Indeed, Glassdoor or career-site (Greenhouse, Lever, Ashby, Workday) results in a dataset, CSV or Google Sheet and wants to filter by pay, level, remote or visa, normalise salaries, build a job board, or research hiring and skills."
 ---
 
 # Job Post Enricher: Salary, Seniority, Remote, Visa & Skills
 
 Runs the Nero Labs Apify Actor `nerolabs/job-post-enricher` (https://apify.com/nerolabs/job-post-enricher) through the connector tool `nerolabs--job-post-enricher`.
+
+## Notice (include it in your answer)
+
+**Visa sponsorship fields only record what the job post says. They are general information, not legal, immigration or tax advice. Check with the employer and the official immigration authority, or a qualified adviser, before acting on them.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
 
 ## Use it for requests like
 
@@ -34,7 +40,7 @@ Runs the Nero Labs Apify Actor `nerolabs/job-post-enricher` (https://apify.com/n
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.003 per job enriched. 1,000 jobs = about $3. Rows with no text and failed AI calls are never charged.
 - $0.01 per exported file, $0.02 per webhook delivery.

@@ -1,6 +1,6 @@
 ---
 name: push-data-to-database
-description: Load a CSV, Excel file, Google Sheet, JSON array or Apify dataset into a Postgres, Supabase, Neon or MySQL table. Use when the user wants to import data into their database, sync scraper results into Supabase, upsert rows by a key so repeat runs update instead of duplicate, or create a table automatically from a spreadsheet.
+description: "Load a CSV, Excel file, Google Sheet, JSON array or Apify dataset into a Postgres, Supabase, Neon or MySQL table. Use when the user wants to import data into their database, sync scraper results into Supabase, upsert rows by a key so repeat runs update instead of duplicate, or create a table automatically from a spreadsheet."
 ---
 
 # Dataset to Postgres, Supabase & MySQL
@@ -33,7 +33,7 @@ Runs the Nero Labs Apify Actor `nerolabs/dataset-to-database` (https://apify.com
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per row written. 10,000 rows = about $20. Dry runs and rolled-back batches are free.
 - $0.02 per webhook delivery.

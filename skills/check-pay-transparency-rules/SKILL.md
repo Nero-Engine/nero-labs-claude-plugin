@@ -1,11 +1,17 @@
 ---
 name: check-pay-transparency-rules
-description: Check whether a job post must show the pay range, and exactly what it must include, under US state and city laws, Canadian provinces and the EU Pay Transparency Directive country by country. Use before publishing or writing a job ad, or to audit a batch of postings for compliance.
+description: "Check whether a job post must show the pay range, and exactly what it must include, under US state and city laws, Canadian provinces and the EU Pay Transparency Directive country by country. Use before publishing or writing a job ad, or to audit a batch of postings for compliance."
 ---
 
 # Pay Transparency Law Checker for Job Posts
 
 Runs the Nero Labs Apify Actor `nerolabs/pay-transparency-rules` (https://apify.com/nerolabs/pay-transparency-rules) through the connector tool `nerolabs--pay-transparency-rules`.
+
+## Notice (include it in your answer)
+
+**This is general information from official public sources. It is not legal, immigration or tax advice. Check the official source or a qualified adviser before acting on it.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
 
 ## Use it for requests like
 
@@ -28,7 +34,7 @@ Runs the Nero Labs Apify Actor `nerolabs/pay-transparency-rules` (https://apify.
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.003 per answered check. 1,000 posts = $3.
 

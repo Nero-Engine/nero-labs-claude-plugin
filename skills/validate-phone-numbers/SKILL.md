@@ -1,11 +1,15 @@
 ---
 name: validate-phone-numbers
-description: Validate and format many phone numbers at once. Use when the user asks which numbers in a CSV, sheet or dataset are real, wants them in international E.164 format for a dialler or SMS tool, needs mobile versus landline, country, region, original carrier or timezone, or wants premium-rate, VoIP and duplicate numbers flagged.
+description: "Validate and format many phone numbers at once. Use when the user asks which numbers in a CSV, sheet or dataset are real, wants them in international E.164 format for a dialler or SMS tool, needs mobile versus landline, country, region, original carrier or timezone, or wants premium-rate, VoIP and duplicate numbers flagged."
 ---
 
 # Bulk Phone Number Validator & Cleaner
 
 Runs the Nero Labs Apify Actor `nerolabs/phone-number-validator` (https://apify.com/nerolabs/phone-number-validator) through the connector tool `nerolabs--phone-number-validator`.
+
+## Data source and opt-out
+
+This tool only checks the phone numbers the user supplies, using Google's open phone number rules. It does not look up or add anyone's contact details. A person who wants their number removed should ask the owner of the list. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -34,7 +38,7 @@ Runs the Nero Labs Apify Actor `nerolabs/phone-number-validator` (https://apify.
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per number checked. 10,000 numbers = about $20.
 - $0.01 per exported file, $0.02 per webhook delivery.

@@ -1,6 +1,6 @@
 # Privacy policy: Nero Labs Data Tools plugin
 
-Last updated: 3 October 2026 (version 1.1.0)
+Last updated: 19 December 2026 (version 1.10.0)
 
 This policy covers the Nero Labs Data Tools plugin for Claude. The plugin is published by Nero Engine Group Ltd, trading as Nero Labs, registered in England and Wales (company number 16521432), registered office 66 Paul Street, London, EC2A 4NA. We are registered with the Information Commissioner's Office under number ZB914271. Contact: founder@neroengine.com.
 
@@ -19,9 +19,13 @@ Some Actors pass your data to one outside service to do their job:
 - HTTP Request Sender sends your rows to the API address you choose.
 - Dataset to Postgres, Supabase & MySQL writes your rows into the database you choose.
 - Dataset AI Enrichment, and the Chart Generator's optional summary, send row text to AI models through Apify's OpenRouter Actor.
-- The company, registry and monitor tools query the public sources named in the README (for example Companies House, The Gazette, SEC EDGAR, Amazon or USCIS), sometimes through Apify's proxy.
+- The company, registry and monitor tools query the public sources named in the README (for example Companies House, The Gazette and SEC EDGAR). Where a site blocks a request, the page is skipped and reported as blocked; the plugin does not try to get round a block.
 
 The remaining tools do their work inside the Apify run, apart from reading the links, websites and domains you give them.
+
+## Contact details and people named in public registers
+
+The website contact tool reads only a business's own public website pages, returns shared role inboxes such as info@ and sales@ by default, never guesses an address and honours robots.txt. The company tools read official public registers, which can name directors, board members or insiders as the register publishes them. Nero Labs does not hold or see the results (they go to your Apify account). To opt out of the website tool, either add `User-agent: nerolabs-website-contact-finder` and `Disallow: /` to your site's robots.txt, or email founder@neroengine.com from an address at your domain and we add the domain to the tool's do-not-read list, which the tool obeys on every run. For a register entry, ask the register itself to correct, protect or remove it. For any other request to Nero Labs, email founder@neroengine.com.
 
 ## What Nero Labs sees
 

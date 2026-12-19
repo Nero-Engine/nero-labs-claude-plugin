@@ -1,6 +1,6 @@
 ---
 name: join-two-datasets
-description: Join or merge two tables (CSV, Excel, Google Sheets, JSON or Apify datasets) on a shared key, like VLOOKUP or a SQL join. Use when the user asks to enrich one list with columns from another, match two sheets on email, SKU, ID or domain, find rows in one list that are missing from the other (anti join), or stack two datasets into one (union).
+description: "Join or merge two tables (CSV, Excel, Google Sheets, JSON or Apify datasets) on a shared key, like VLOOKUP or a SQL join. Use when the user asks to enrich one list with columns from another, match two sheets on email, SKU, ID or domain, find rows in one list that are missing from the other (anti join), or stack two datasets into one (union)."
 ---
 
 # Dataset Join & Merge (VLOOKUP for Datasets)
@@ -33,7 +33,7 @@ Each side takes its own source: `leftDatasetId` / `leftFileUrl` / `leftData` and
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per matched (joined) row, $0.001 per one-sided row (unmatched rows kept, anti joins, union rows).
 - $0.01 per exported file, $0.02 per webhook delivery.

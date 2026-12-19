@@ -1,6 +1,6 @@
 ---
 name: download-files-from-links
-description: Download every image or file linked in a CSV, Excel file, Google Sheet, JSON array or Apify dataset, store each with a public link, and optionally zip them all. Use when the user asks to download all product images, property photos, PDFs or attachments from a list or scraper output, rename files by SKU or ID, or get one ZIP of every file.
+description: "Download every image or file linked in a CSV, Excel file, Google Sheet, JSON array or Apify dataset, store each with a public link, and optionally zip them all. Use when the user asks to download all product images, property photos, PDFs or attachments from a list or scraper output, rename files by SKU or ID, or get one ZIP of every file."
 ---
 
 # Bulk Image & File Downloader
@@ -37,7 +37,7 @@ Runs the Nero Labs Apify Actor `nerolabs/bulk-file-downloader` (https://apify.co
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.004 per file stored, plus $0.003 per full 10 MB. 1,000 small images = about $4. Broken links, web pages and repeats are free.
 - ZIPs are charged by size like files. $0.01 per exported results file, $0.02 per webhook delivery.

@@ -1,6 +1,6 @@
 ---
 name: extract-text-from-pdfs
-description: Extract text, tables and metadata from many PDFs at once. Use when the user has a list, sheet or dataset of PDF links (reports, filings, contracts, price lists, brochures, research papers) and wants the text or tables from each as plain text or Markdown for an LLM, kept next to their own columns. Scanned PDFs with no text layer are flagged, not guessed.
+description: "Extract text, tables and metadata from many PDFs at once. Use when the user has a list, sheet or dataset of PDF links (reports, filings, contracts, price lists, brochures, research papers) and wants the text or tables from each as plain text or Markdown for an LLM, kept next to their own columns. Scanned PDFs with no text layer are flagged, not guessed."
 ---
 
 # PDF Extractor: Bulk PDF to Text, Tables & Markdown
@@ -36,7 +36,7 @@ PDFs flagged `needs_ocr` are scans: send those to the ocr-images-and-scanned-pdf
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.01 per PDF that returned real text. 100 PDFs = about $1.
 - $0.002 per PDF that has no text layer (flagged for OCR).

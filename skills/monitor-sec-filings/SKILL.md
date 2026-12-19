@@ -1,11 +1,15 @@
 ---
 name: monitor-sec-filings
-description: Get only the new SEC EDGAR filings for watched US public companies since the last check: 8-K material events, Form 4 insider trades, 13D and 13G large stakeholder filings, or any other form type. Use when the user wants alerts on insider buying or selling, material news filings, or activist stakes for a list of tickers.
+description: "Get only the new SEC EDGAR filings for watched US public companies since the last check: 8-K material events, Form 4 insider trades, 13D and 13G large stakeholder filings, or any other form type. Use when the user wants alerts on insider buying or selling, material news filings, or activist stakes for a list of tickers."
 ---
 
 # SEC Filings Monitor: EDGAR 8-K, Form 4 Insider & 13D Alerts
 
 Runs the Nero Labs Apify Actor `nerolabs/sec-edgar-filing-monitor` (https://apify.com/nerolabs/sec-edgar-filing-monitor) through the connector tool `nerolabs--sec-edgar-filing-monitor`.
+
+## Data source and opt-out
+
+Data comes only from the SEC's public EDGAR database (filings name insiders and large holders as filed). These are public register records, so Nero Labs cannot change or remove them. A person or business that wants an entry corrected, protected or removed has to ask the SEC directly. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -29,7 +33,7 @@ Every run remembers what it already reported, so running it again (or on an Apif
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.10 per new filing returned. Runs with nothing new cost almost nothing.
 

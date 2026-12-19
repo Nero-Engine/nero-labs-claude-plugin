@@ -1,11 +1,15 @@
 ---
 name: ireland-company-lookup
-description: Look up Irish companies in the Companies Registration Office (CRO) by number or name, or watch them for status changes, new annual returns or accounts, and dissolutions. Use for Irish company checks, KYB, supplier verification or alerts on Irish clients.
+description: "Look up Irish companies in the Companies Registration Office (CRO) by number or name, or watch them for status changes, new annual returns or accounts, and dissolutions. Use for Irish company checks, KYB, supplier verification or alerts on Irish clients."
 ---
 
 # Ireland CRO Company Registry Lookup & Monitor
 
 Runs the Nero Labs Apify Actor `nerolabs/ireland-cro-monitor` (https://apify.com/nerolabs/ireland-cro-monitor) through the connector tool `nerolabs--ireland-cro-monitor`.
+
+## Data source and opt-out
+
+Data comes only from the official Irish Companies Registration Office (CRO) public register. These are public register records, so Nero Labs cannot change or remove them. A person or business that wants an entry corrected, protected or removed has to ask the CRO directly. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -27,7 +31,7 @@ Runs the Nero Labs Apify Actor `nerolabs/ireland-cro-monitor` (https://apify.com
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.01 per company record (a confirmed not-found is charged too).
 - Monitor mode: $0.05 per change, $0.002 per company unchanged.

@@ -1,11 +1,15 @@
 ---
 name: poland-company-lookup
-description: Look up Polish companies in the official KRS (National Court Register) by KRS number, or watch them for new registry entries and suspension changes. Use for Polish KYB, supplier checks, or alerts on Polish companies.
+description: "Look up Polish companies in the official KRS (National Court Register) by KRS number, or watch them for new registry entries and suspension changes. Use for Polish KYB, supplier checks, or alerts on Polish companies."
 ---
 
 # Poland KRS Company Registry Lookup & Monitor
 
 Runs the Nero Labs Apify Actor `nerolabs/poland-krs-monitor` (https://apify.com/nerolabs/poland-krs-monitor) through the connector tool `nerolabs--poland-krs-monitor`.
+
+## Data source and opt-out
+
+Data comes only from the official Polish KRS (National Court Register) public register, including the board members it lists. These are public register records, so Nero Labs cannot change or remove them. A person or business that wants an entry corrected, protected or removed has to ask the KRS directly. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -28,7 +32,7 @@ Runs the Nero Labs Apify Actor `nerolabs/poland-krs-monitor` (https://apify.com/
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.01 per record.
 - Monitor mode: $0.05 per change, $0.002 per company unchanged.

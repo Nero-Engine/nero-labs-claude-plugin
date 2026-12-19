@@ -1,6 +1,6 @@
 ---
 name: find-new-or-changed-rows
-description: Compare two versions of a list (CSV, Excel, Google Sheet, JSON or Apify dataset) and return only what was added, removed or changed, or only rows never seen before. Use when the user asks what is new since the last scrape, which prices changed, which listings disappeared, to watch a Google Sheet or a scraper for new items on a schedule, or to stop getting duplicates from a repeated scraper run.
+description: "Compare two versions of a list (CSV, Excel, Google Sheet, JSON or Apify dataset) and return only what was added, removed or changed, or only rows never seen before. Use when the user asks what is new since the last scrape, which prices changed, which listings disappeared, to watch a Google Sheet or a scraper for new items on a schedule, or to stop getting duplicates from a repeated scraper run."
 ---
 
 # Dataset Diff & Change Detector: Only New Items
@@ -30,7 +30,7 @@ Always set `keyFields` (e.g. `["url"]` or `["sku"]`) so a changed row is not mis
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.005 per difference found (added, removed or changed row). Unchanged rows are free unless `includeUnchanged` is on ($0.0005 each).
 - $0.01 per exported file, $0.02 per webhook delivery.

@@ -1,6 +1,6 @@
 ---
 name: seo-audit-websites
-description: Run an on-page SEO audit on many websites at once and get a 0-100 SEO score, an A to F grade and a plain-English list of what to fix for each (title, meta description, H1, noindex, HTTPS, mobile viewport, thin content, image alt text, Open Graph, structured data, sitemap, robots.txt, broken links). Use when the user has a list, sheet or scraper dataset of websites (for example Google Maps leads or client sites) and asks which have bad SEO, wants SEO problems as a sales opener, wants a monthly SEO check of client sites, or wants an SEO audit of one or more pages.
+description: "Run an on-page SEO audit on many websites at once and get a 0-100 SEO score, an A to F grade and a plain-English list of what to fix for each (title, meta description, H1, noindex, HTTPS, mobile viewport, thin content, image alt text, Open Graph, structured data, sitemap, robots.txt, broken links). Use when the user has a list, sheet or scraper dataset of websites (for example Google Maps leads or client sites) and asks which have bad SEO, wants SEO problems as a sales opener, wants a monthly SEO check of client sites, or wants an SEO audit of one or more pages."
 ---
 
 # SEO Audit Tool: Bulk Website Checker for CSV, Sheet or Dataset
@@ -36,7 +36,7 @@ Runs the Nero Labs Apify Actor `nerolabs/bulk-seo-audit` (https://apify.com/nero
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.005 per page audited. 1,000 sites = about $5. Blocked, unreachable, error and duplicate rows are free.
 - $0.0005 per link checked, only when `checkLinks` is on.

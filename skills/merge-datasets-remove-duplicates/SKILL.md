@@ -1,6 +1,6 @@
 ---
 name: merge-datasets-remove-duplicates
-description: Combine many lists into one and remove the duplicates between them: several Apify datasets (for example the same scraper run once per city, keyword or week), CSV, Excel or JSON files and Google Sheets. Use when the user asks to merge scraper runs, stack several sheets into one, dedupe across lists by phone, website, placeId or URL, keep the most complete copy of each record, fill blanks from the duplicates, or see which list each row came from.
+description: "Combine many lists into one and remove the duplicates between them: several Apify datasets (for example the same scraper run once per city, keyword or week), CSV, Excel or JSON files and Google Sheets. Use when the user asks to merge scraper runs, stack several sheets into one, dedupe across lists by phone, website, placeId or URL, keep the most complete copy of each record, fill blanks from the duplicates, or see which list each row came from."
 ---
 
 # Merge Datasets & Remove Duplicates
@@ -35,7 +35,7 @@ Give it as many sources as needed, all merged together:
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.001 per merged row written (rows read and duplicates removed are free). 10,000 unique rows = about $10.
 - $0.01 per exported file, $0.02 per webhook delivery.

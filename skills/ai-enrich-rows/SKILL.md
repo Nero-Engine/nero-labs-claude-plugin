@@ -1,6 +1,6 @@
 ---
 name: ai-enrich-rows
-description: Run one AI instruction on every row of a spreadsheet, Google Sheet, CSV or Apify dataset and add the answers as new columns. Use when the user asks to classify, tag, categorise, score, summarise, translate, extract fields from or clean up text in hundreds or thousands of rows at once (for example "label each review positive or negative", "pull the city out of each address", "score each lead 1 to 10"). Use it when the data is too big to do in the chat itself.
+description: "Run one AI instruction on every row of a spreadsheet, Google Sheet, CSV or Apify dataset and add the answers as new columns. Use when the user asks to classify, tag, categorise, score, summarise, translate, extract fields from or clean up text in hundreds or thousands of rows at once (for example \"label each review positive or negative\", \"pull the city out of each address\", \"score each lead 1 to 10\"). Use it when the data is too big to do in the chat itself."
 ---
 
 # Dataset AI Enrichment: Bulk LLM Classify and Extract
@@ -34,7 +34,7 @@ Runs the Nero Labs Apify Actor `nerolabs/dataset-ai-enrich` (https://apify.com/n
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per row enriched (10 to 30% less on bigger Apify plans), plus the AI tokens billed through Apify's OpenRouter Actor (about $0.001 per row on Haiku on paid Apify plans; free Apify plans pay about 10x the token rate). 1,000 rows = about $3 on a paid plan.
 - $0.01 per exported file, $0.02 per webhook delivery.

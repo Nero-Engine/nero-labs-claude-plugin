@@ -1,11 +1,21 @@
 ---
 name: verify-uk-business
-description: Check whether a UK company, tradesperson or online seller looks legitimate before paying them. Use when the user asks "is this company legit", "is this builder a scam", "can I trust this website", wants due diligence on a UK supplier, or wants a whole list of UK businesses risk-checked. Checks Companies House, The Gazette (insolvency), the UK Sanctions List and, for food businesses, Food Standards Agency hygiene ratings.
+description: "Check whether a UK company, tradesperson or online seller looks legitimate before paying them. Use when the user asks \"is this company legit\", \"is this builder a scam\", \"can I trust this website\", wants due diligence on a UK supplier, or wants a whole list of UK businesses risk-checked. Checks Companies House, The Gazette (insolvency), the UK Sanctions List and, for food businesses, Food Standards Agency hygiene ratings."
 ---
 
 # UK Business Trust Check: Verify Any UK Company or Trader
 
 Runs the Nero Labs Apify Actor `nerolabs/uk-business-trust-check` (https://apify.com/nerolabs/uk-business-trust-check) through the connector tool `nerolabs--uk-business-trust-check`.
+
+## Notice (include it in your answer)
+
+**This is general information from official public sources (Companies House, The Gazette, the UK Sanctions List and the Food Standards Agency). It is not legal, financial or tax advice, and it is not a guarantee that a business is or is not trustworthy. Check the official source or a qualified adviser before acting on it.**
+
+You must include this notice, in plain words, in every answer where you report results from this tool.
+
+## Data source and opt-out
+
+Data comes only from the official public sources Companies House, The Gazette, the UK Sanctions List and, for food businesses, the Food Standards Agency (it can name directors as the registers publish them). These are public register records, so Nero Labs cannot change or remove them. A person or business that wants an entry corrected, protected or removed has to ask the source concerned (Companies House, The Gazette, the UK Sanctions List or the Food Standards Agency) directly. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -30,7 +40,7 @@ Report the verdict with its cited reasons, and say it is an automated check of p
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.05 per business checked. 100 businesses = $5.
 

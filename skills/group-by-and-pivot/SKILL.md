@@ -1,6 +1,6 @@
 ---
 name: group-by-and-pivot
-description: Summarise a CSV, Excel file, Google Sheet, JSON array or Apify dataset with GROUP BY and pivot tables: counts, sums, averages, min, max and median per group, by day, week, month, quarter or year. Use when the user asks how many rows per category, total sales by region, average rating per city, monthly counts, a pivot table, or the top 10 groups by a number.
+description: "Summarise a CSV, Excel file, Google Sheet, JSON array or Apify dataset with GROUP BY and pivot tables: counts, sums, averages, min, max and median per group, by day, week, month, quarter or year. Use when the user asks how many rows per category, total sales by region, average rating per city, monthly counts, a pivot table, or the top 10 groups by a number."
 ---
 
 # Dataset Aggregate, Group By & Pivot
@@ -34,7 +34,7 @@ Runs the Nero Labs Apify Actor `nerolabs/dataset-aggregate-pivot` (https://apify
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.001 per input row read (not per group). A 5,000-row dataset costs about $5 whatever the grouping.
 - $0.01 per exported file, $0.02 per webhook delivery.

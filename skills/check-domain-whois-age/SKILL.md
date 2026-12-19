@@ -1,6 +1,6 @@
 ---
 name: check-domain-whois-age
-description: Look up registration date, expiry date, domain age, registrar and nameservers for many domains at once from the official registries (RDAP, the modern WHOIS). Use when the user asks how old a website or domain is, when domains expire, which domains in a list are unregistered or newly registered (a common scam or new-business signal), or to bulk-check WHOIS for a sheet or dataset.
+description: "Look up registration date, expiry date, domain age, registrar and nameservers for many domains at once from the official registries (RDAP, the modern WHOIS). Use when the user asks how old a website or domain is, when domains expire, which domains in a list are unregistered or newly registered (a common scam or new-business signal), or to bulk-check WHOIS for a sheet or dataset."
 ---
 
 # Bulk WHOIS Lookup & Domain Age Checker
@@ -33,7 +33,7 @@ Runs the Nero Labs Apify Actor `nerolabs/domain-whois-checker` (https://apify.co
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.005 per domain the registry answered. 1,000 domains = about $5. Registries with no RDAP server are free.
 - $0.01 per exported file, $0.02 per webhook delivery.

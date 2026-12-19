@@ -1,6 +1,6 @@
 ---
 name: filter-dataset-rows
-description: Filter, sort, dedupe or reshape rows in a CSV, Excel file, Google Sheet, JSON array or Apify dataset. Use when the user asks to keep only rows that match a rule ("only businesses with no website", "rows where price is under 50", "leads from the last 30 days"), to fix a scraper's ignored date filter, to rename, cast or compute columns, to sort and take the top N, or to export the result as CSV or Excel.
+description: "Filter, sort, dedupe or reshape rows in a CSV, Excel file, Google Sheet, JSON array or Apify dataset. Use when the user asks to keep only rows that match a rule (\"only businesses with no website\", \"rows where price is under 50\", \"leads from the last 30 days\"), to fix a scraper's ignored date filter, to rename, cast or compute columns, to sort and take the top N, or to export the result as CSV or Excel."
 ---
 
 # Dataset Filter & Transform
@@ -36,7 +36,7 @@ Runs the Nero Labs Apify Actor `nerolabs/dataset-filter-transform` (https://apif
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per row kept (rows filtered out are free). 1,000 kept rows = about $2.
 - $0.01 per exported file, $0.02 per confirmed webhook delivery.

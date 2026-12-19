@@ -1,6 +1,6 @@
 ---
 name: find-uk-tip-recycling-centre
-description: Find the nearest UK household waste recycling centres (tips) to a postcode, with distance, opening hours, accepted materials and trade-waste rules. Use when someone asks where to take rubbish, garden waste, electricals, batteries or a mattress, or which tip near them accepts trade waste from a van.
+description: "Find the nearest UK household waste recycling centres (tips) to a postcode, with distance, opening hours, accepted materials and trade-waste rules. Use when someone asks where to take rubbish, garden waste, electricals, batteries or a mattress, or which tip near them accepts trade waste from a van."
 ---
 
 # UK Waste & Tip Finder
@@ -28,7 +28,7 @@ Runs the Nero Labs Apify Actor `nerolabs/uk-waste-tip-finder` (https://apify.com
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.02 per site returned. 5 nearest tips = $0.10. Nothing found costs nothing.
 

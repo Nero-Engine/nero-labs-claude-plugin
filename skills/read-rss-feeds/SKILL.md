@@ -1,6 +1,6 @@
 ---
 name: read-rss-feeds
-description: Read the newest posts, articles or podcast episodes from many RSS, Atom or JSON feeds, or from plain website addresses (the site's own feed is found automatically), with title, link, date, author, summary, tags, image and audio link. Use when the user wants to monitor blogs, news sites, competitors or podcasts, wants only what is new since the last check, wants news on a topic from many sources filtered by keywords or date, or has a list, sheet or dataset of websites and wants each one's latest posts kept next to their own columns.
+description: "Read the newest posts, articles or podcast episodes from many RSS, Atom or JSON feeds, or from plain website addresses (the site's own feed is found automatically), with title, link, date, author, summary, tags, image and audio link. Use when the user wants to monitor blogs, news sites, competitors or podcasts, wants only what is new since the last check, wants news on a topic from many sources filtered by keywords or date, or has a list, sheet or dataset of websites and wants each one's latest posts kept next to their own columns."
 ---
 
 # RSS Feed Reader: Bulk Feeds from a CSV, Google Sheet or Dataset
@@ -37,7 +37,7 @@ Runs the Nero Labs Apify Actor `nerolabs/rss-feed-reader` (https://apify.com/ner
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.001 per item delivered. 1,000 items = about $1.
 - Failed feeds, filtered items, repeats and duplicates are free.

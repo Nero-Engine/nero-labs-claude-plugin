@@ -1,11 +1,15 @@
 ---
 name: validate-email-list
-description: Clean and validate an email list before sending. Use when the user asks to check which emails in a CSV, sheet or dataset are valid, remove bounces before a campaign, flag throwaway or disposable addresses, fix typos like gmial.com, find shared inboxes like info@, or remove duplicate emails. Checks format and whether the domain accepts mail; it does not confirm that each individual mailbox exists.
+description: "Clean and validate an email list before sending. Use when the user asks to check which emails in a CSV, sheet or dataset are valid, remove bounces before a campaign, flag throwaway or disposable addresses, fix typos like gmial.com, find shared inboxes like info@, or remove duplicate emails. Checks format and whether the domain accepts mail; it does not confirm that each individual mailbox exists."
 ---
 
 # Bulk Email Validator & List Cleaner
 
 Runs the Nero Labs Apify Actor `nerolabs/email-list-cleaner` (https://apify.com/nerolabs/email-list-cleaner) through the connector tool `nerolabs--email-list-cleaner`.
+
+## Data source and opt-out
+
+This tool only checks the addresses the user supplies, using the address format and public DNS records. It does not look up or add anyone's contact details. A person who wants their address removed should ask the owner of the list. For anything Nero Labs itself can do about a request, email founder@neroengine.com.
 
 ## Use it for requests like
 
@@ -33,7 +37,7 @@ Tell the user plainly that a "valid" verdict means the address is well formed an
 
 ## Cost
 
-Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or proxy charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
+Billed per event to the user's Apify account at the Actor's listed price. The user pays nothing else: no compute or other charges on top. Prices below are the Free plan rate; paid Apify plans get tier discounts. New Apify accounts include free monthly credit.
 
 - $0.002 per address checked. 10,000 emails = about $20.
 - $0.01 per exported file, $0.02 per webhook delivery.
